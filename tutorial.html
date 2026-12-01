@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SIMO · Vencendo — Como usar</title>
+<style>
+  :root{--ink:#0B2E4F;--mut:#5a6a7a;--line:#dde5ee;--accent:#2b6ca3;--bg:#f7fafd}
+  *{box-sizing:border-box}
+  body{font-family:system-ui,-apple-system,Segoe UI,sans-serif;max-width:820px;margin:0 auto;
+       padding:28px 20px 70px;color:var(--ink);line-height:1.55;background:#fff;font-size:15px}
+  h1{margin:0 0 4px;font-size:27px;letter-spacing:-.02em}
+  .sub{color:var(--mut);font-size:14px;margin:0 0 8px}
+  .back{font-size:13px;color:var(--accent);text-decoration:none}
+  .back:hover{text-decoration:underline}
+  nav{border:1px solid var(--line);background:var(--bg);border-radius:12px;padding:14px 18px;margin:22px 0 30px}
+  nav b{font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--mut)}
+  nav ol{margin:8px 0 0;padding-left:20px;columns:2;column-gap:26px}
+  nav li{margin:3px 0;font-size:14px}
+  nav a{color:var(--ink);text-decoration:none;border-bottom:1px solid #cfdcea}
+  nav a:hover{border-color:var(--accent);color:var(--accent)}
+  section{margin:0 0 34px;scroll-margin-top:16px}
+  h2{font-size:19px;margin:0 0 4px;letter-spacing:-.01em;display:flex;align-items:center;gap:9px}
+  h2 .k{display:inline-flex;align-items:center;justify-content:center;min-width:26px;height:26px;padding:0 7px;
+        border-radius:8px;background:var(--ink);color:#fff;font-size:13px;font-weight:700}
+  .lead{color:#33475b;font-size:14px;margin:6px 0 14px}
+  dl{margin:0}
+  dt{font-weight:650;font-size:14.5px;margin:14px 0 2px}
+  dd{margin:0;font-size:14px;color:#33475b}
+  .card{border:1px solid var(--line);border-radius:11px;padding:14px 17px;background:#fdfefe}
+  .card + .card{margin-top:10px}
+  code{background:#eef2f7;padding:1px 6px;border-radius:5px;font-size:13px}
+  kbd{background:#fff;border:1px solid #cfdae6;border-bottom-width:2px;border-radius:5px;padding:1px 6px;font-size:12.5px}
+  .tip{border-left:3px solid var(--accent);background:#f2f7fc;padding:10px 14px;border-radius:0 8px 8px 0;
+       font-size:13.5px;color:#2c455c;margin:14px 0 0}
+  .warn{border-left:3px solid #d69e2e;background:#fffaf0;padding:10px 14px;border-radius:0 8px 8px 0;
+       font-size:13.5px;color:#6b4d10;margin:14px 0 0}
+  table{border-collapse:collapse;width:100%;font-size:13.8px;margin:10px 0 0}
+  th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:var(--mut);font-weight:650}
+  footer{margin-top:40px;padding-top:16px;border-top:1px solid var(--line);font-size:12.5px;color:var(--mut)}
+  @media(max-width:600px){nav ol{columns:1}}
+  @media print{nav{display:none}body{font-size:12pt}section{break-inside:avoid}}
+</style>
+</head>
+<body>
+<h1>SIMO · Vencendo — como usar</h1>
+<p class="sub">Guia rápido do painel que aparece no Geomapas.</p>
+<a class="back" href="instalar.html">← voltar para a instalação</a>
+
+<nav>
+  <b>Nesta página</b>
+  <ol>
+    <li><a href="#abrir">Abrir o painel</a></li>
+    <li><a href="#tela">O que tem na tela</a></li>
+    <li><a href="#filtros">Filtros</a></li>
+    <li><a href="#equipes">Equipes e rotas</a></li>
+    <li><a href="#lotes">Lotes</a></li>
+    <li><a href="#mapa">Ferramentas do mapa</a></li>
+    <li><a href="#servicos">Serviços, extras e busca</a></li>
+    <li><a href="#avisos">Avisos</a></li>
+    <li><a href="#problemas">Se algo não funcionar</a></li>
+  </ol>
+</nav>
+
+<section id="abrir">
+  <h2><span class="k">1</span>Abrir o painel</h2>
+  <p class="lead">Entre no Geomapas normalmente. O painel abre sozinho à direita, já na regional escolhida no topo da tela.</p>
+  <div class="card">
+    <dl>
+      <dt>A regional é automática</dt>
+      <dd>O painel lê a regional do seletor do Geomapas. Trocar de regional no Geomapas troca o painel: outra lista, outros filtros de cidade, outras zonas e grupos.</dd>
+      <dt>Fechar e reabrir</dt>
+      <dd>O <b>×</b> no cabeçalho fecha o painel. Para voltar, recarregue a página (<kbd>F5</kbd>).</dd>
+      <dt>Se o painel não aparecer</dt>
+      <dd>Quase sempre é o passo 2 da <a href="instalar.html">instalação</a>: a chave <b>Permitir scripts do usuário</b> está desligada no Tampermonkey.</dd>
+    </dl>
+  </div>
+</section>
+
+<section id="tela">
+  <h2><span class="k">2</span>O que tem na tela</h2>
+  <p class="lead">O cabeçalho mostra a regional. Abaixo ficam os três números do dia; embaixo, as abas com os serviços.</p>
+  <table>
+    <tr><th>Elemento</th><th>Para que serve</th></tr>
+    <tr><td><b>Serviços no corte</b></td><td>Total de serviços com vencimento até a data escolhida.</td></tr>
+    <tr><td><b>Atrasados</b></td><td>Os que já passaram do vencimento. Clique para filtrar a lista e o mapa.</td></tr>
+    <tr><td><b>Vencem hoje</b></td><td>Os que vencem no dia de hoje. Clique para filtrar.</td></tr>
+    <tr><td><b>Até a data</b></td><td>A data de corte. <b>Alterar</b> muda o dia (até 14 dias à frente).</td></tr>
+    <tr><td>Aba <b>Equipes</b></td><td>Serviços agrupados por equipe, já na ordem da rota real.</td></tr>
+    <tr><td>Aba <b>Serviços</b></td><td>Lista corrida, sem agrupar por equipe.</td></tr>
+    <tr><td>Aba <b>Extras</b></td><td>Serviços que você incluiu à mão, mesmo fora do corte.</td></tr>
+    <tr><td>Aba <b>Arquivados</b></td><td>O que você tirou da lista. Dá para restaurar.</td></tr>
+  </table>
+  <div class="tip">Clicar de novo num filtro ligado desliga ele. Se a lista esvaziar, é sinal de que algum filtro está ativo.</div>
+</section>
+
+<section id="filtros">
+  <h2><span class="k">3</span>Filtros</h2>
+  <dl>
+    <dt>Equipes</dt>
+    <dd>Marque as equipes que quer ver. <b>Todas</b> marca todas (clicar de novo zera). Equipe marcada aparece mesmo sem serviço no dia — útil para conferir rota vazia.</dd>
+
+    <dt>Tipos de serviço</dt>
+    <dd>Em <b>Serviços</b>, marque ou desmarque os tipos. Desmarcar tudo deixa lista e mapa vazios.</dd>
+
+    <dt>Cidades (botão de pino no cabeçalho)</dt>
+    <dd>Por padrão vêm <b>todas as cidades da regional</b>. Desmarque as que não quer para trabalhar só numa área. A escolha é salva por regional: ao voltar para a regional depois, as mesmas cidades continuam marcadas.</dd>
+
+    <dt>Norte / Sul</dt>
+    <dd>As abas <b>Todas / Norte / Sul</b> usam a linha de divisão. Se a linha ainda não existe, clique em <b>Divisão</b> na barra de ferramentas do mapa e desenhe.</dd>
+
+    <dt>Só atrasados / Só hoje</dt>
+    <dd>Atalhos que aproveitam os mesmos números do topo, para quando você só quer a lista crítica.</dd>
+
+    <dt>Ocultar despachados</dt>
+    <dd>Esconde do mapa os serviços que já estão em alguma equipe, deixando à vista só o que falta distribuir.</dd>
+  </dl>
+  <div class="warn">Cidade é calculada pela posição do serviço no mapa. Se a camada de municípios não carregar, o filtro de cidade fica desligado e a lista mostra tudo da regional.</div>
+</section>
+
+<section id="equipes">
+  <h2><span class="k">4</span>Equipes e rotas</h2>
+  <div class="card">
+    <dl>
+      <dt>Abrir uma equipe</dt>
+      <dd>Clique na equipe para ver os serviços na ordem da rota, com endereço e vencimento. A numeração é a mesma do Geomapas.</dd>
+      <dt>Mostrar a vencer</dt>
+      <dd>Dentro da equipe, inclui os serviços futuros (fora do corte) daquela equipe.</dd>
+      <dt>Rota completa</dt>
+      <dd>Traz também os serviços antigos que já estavam na rota, para você ver o traçado inteiro.</dd>
+      <dt>Fora da região</dt>
+      <dd>Quando a divisão Norte/Sul está ativa, este botão mostra quantos serviços da equipe estão do outro lado e permite vê-los.</dd>
+      <dt>Desenhar a rota no mapa</dt>
+      <dd>Ao abrir a equipe, a rota dela é ligada no mapa. Fechar a equipe desliga.</dd>
+    </dl>
+  </div>
+</section>
+
+<section id="lotes">
+  <h2><span class="k">5</span>Lotes</h2>
+  <p class="lead">Lote é um grupo de serviços <b>sem equipe</b> que você junta numa rota própria. Serve para planejar antes de distribuir.</p>
+  <div class="card">
+    <dl>
+      <dt>Criar</dt>
+      <dd><b>Novo lote</b> (ou selecione no mapa com o <b>Laço</b>), dê um nome, ajuste a ordem e clique em <b>Criar lote</b>.</dd>
+      <dt>Gaveta “Sem equipe”</dt>
+      <dd>Lista os serviços ainda sem equipe. Na janela do lote, ela fica ao lado para você puxar serviços.</dd>
+      <dt>Âncora</dt>
+      <dd>O número ao lado do serviço é a posição na rota. Clique nele para <b>fixar</b>: o serviço não sai do lugar quando você otimiza.</dd>
+      <dt>Otimizar</dt>
+      <dd>Reordena o lote por proximidade, respeitando as âncoras.</dd>
+      <dt>Renomear, mesclar, excluir</dt>
+      <dd>Ficam nos botões do cartão de cada lote na aba de lotes.</dd>
+      <dt>Mover e redimensionar a janela</dt>
+      <dd>Arraste a <b>barra do topo</b> para mover e o <b>canto inferior direito</b> para redimensionar.</dd>
+    </dl>
+  </div>
+</section>
+
+<section id="mapa">
+  <h2><span class="k">6</span>Ferramentas do mapa</h2>
+  <p class="lead">Ficam na barra ao lado do painel.</p>
+  <table>
+    <tr><th>Botão</th><th>O que faz</th></tr>
+    <tr><td><b>Divisão</b></td><td>Desenha a linha que separa Norte e Sul. A divisão fica salva por regional.</td></tr>
+    <tr><td><b>Laço</b></td><td>Desenha um polígono para selecionar vários serviços de uma vez.</td></tr>
+    <tr><td><b>Grupo</b></td><td>Cria uma área com nome e cor para separar serviços no mapa.</td></tr>
+    <tr><td><b>Esconder originais</b></td><td>Some com os marcadores do próprio Geomapas, deixando só os do painel.</td></tr>
+    <tr><td><b>Ocultar despachados</b></td><td>Esconde os serviços que já têm equipe.</td></tr>
+  </table>
+  <div class="tip">Os grupos também respeitam o filtro de cidades: se você desmarcar a cidade onde o grupo está, ele desaparece da lista.</div>
+</section>
+
+<section id="servicos">
+  <h2><span class="k">7</span>Serviços, extras e busca</h2>
+  <div class="card">
+    <dl>
+      <dt>Buscar</dt>
+      <dd>A lupa no cabeçalho procura por UC, nota, documento ou rua. Clique no resultado para localizar no mapa.</dd>
+      <dt>Ver o detalhe</dt>
+      <dd>Clique no serviço para abrir endereço, vencimento, equipe e o botão de extra.</dd>
+      <dt>Extras</dt>
+      <dd>Serve para serviço fora do corte que você precisa acompanhar. Ele entra na aba <b>Extras</b> e continua no mapa; não conta nos totais de corte.</dd>
+      <dt>Arquivar</dt>
+      <dd>A lixeira tira o serviço da lista. Ele vai para <b>Arquivados</b> e pode voltar quando o Geomapas concluir.</dd>
+    </dl>
+  </div>
+</section>
+
+<section id="avisos">
+  <h2><span class="k">8</span>Avisos</h2>
+  <div class="card">
+    <dl>
+      <dt>Sino</dt>
+      <dd>Avisa quando um lote é criado e quando um serviço entra numa equipe (com o nome da equipe).</dd>
+      <dt>Escolher o que avisar</dt>
+      <dd>Abra o sino e clique na <b>engrenagem</b> para ligar ou desligar cada tipo de aviso.</dd>
+    </dl>
+  </div>
+</section>
+
+<section id="problemas">
+  <h2><span class="k">9</span>Se algo não funcionar</h2>
+  <table>
+    <tr><th>Sintoma</th><th>O que fazer</th></tr>
+    <tr><td>Nenhum painel aparece</td><td>Confira o passo 2 da instalação (<b>Permitir scripts do usuário</b>) e se o script está ativo no Tampermonkey. Depois <kbd>F5</kbd>.</td></tr>
+    <tr><td>Lista vazia</td><td>Provável filtro ligado: veja equipes, tipos, cidades e Norte/Sul. Os números do topo mostram se existe serviço no corte.</td></tr>
+    <tr><td>Cidades não aparecem no pino</td><td>A camada de municípios não carregou. Recarregue a página; o filtro de cidade fica desligado até ela vir.</td></tr>
+    <tr><td>Serviço sumiu da lista</td><td>Pode estar arquivado ou com equipe (se <b>Ocultar despachados</b> estiver ligado). Veja a aba <b>Arquivados</b>.</td></tr>
+    <tr><td>Serviço fora do corte não aparece</td><td>Use <b>Mostrar a vencer</b> na equipe, aumente <b>Até a data</b> ou inclua como <b>extra</b>.</td></tr>
+    <tr><td>Trocou a regional e “sumiram” os grupos</td><td>Zonas e grupos são por regional. Volte para a regional anterior que eles reaparecem.</td></tr>
+  </table>
+</section>
+
+<footer>
+  Painel SIMO · Vencendo — versão de teste multi-região. Dúvida que não está aqui: abra o <b>?</b> no painel, ele tem as perguntas frequentes.
+</footer>
+</body>
+</html>
