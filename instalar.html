@@ -2,67 +2,140 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <title>SIMO · Vencendo — Instalação</title>
 <style>
-  body{font-family:system-ui,sans-serif;max-width:660px;margin:32px auto;padding:0 20px;color:#0B2E4F;line-height:1.45}
-  h1{margin:0 0 4px;font-size:24px}
-  .sub{color:#5a6a7a;font-size:14px;margin:0 0 22px}
-  .step{border:1px solid #dde5ee;border-radius:10px;padding:14px 16px;margin:12px 0}
-  .step b{font-size:15px}
-  .num{display:inline-block;width:22px;height:22px;line-height:22px;text-align:center;border-radius:50%;
-        background:#0B2E4F;color:#fff;font-size:13px;margin-right:8px}
-  .btn{display:inline-block;padding:10px 18px;background:#0B2E4F;color:#fff;border-radius:7px;
-        text-decoration:none;font-weight:600;margin:10px 8px 2px 0;font-size:14px}
-  .btn.alt{background:#2b6ca3}
-  .btn:hover{filter:brightness(1.15)}
-  .note{font-size:12.5px;color:#5a6a7a;margin:8px 0 0}
+  :root{--ink:#0B2E4F;--mut:#5a6a7a;--line:#dde5ee;--accent:#2b6ca3;--ok:#1c8a4b}
+  *{box-sizing:border-box}
+  body{font-family:system-ui,-apple-system,Segoe UI,sans-serif;max-width:680px;margin:0 auto;
+       padding:28px 20px 60px;color:var(--ink);line-height:1.45;background:#fff}
+  h1{margin:0 0 4px;font-size:26px;letter-spacing:-.02em}
+  .sub{color:var(--mut);font-size:14px;margin:0 0 26px}
+  .step{display:grid;grid-template-columns:1fr 250px;gap:18px;align-items:center;
+        border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:0 0 14px;
+        background:linear-gradient(180deg,#fff,#fafcfe)}
+  .step .num{display:inline-flex;align-items:center;justify-content:center;
+        width:26px;height:26px;border-radius:50%;background:var(--ink);color:#fff;
+        font-size:14px;font-weight:700;margin-right:9px;vertical-align:-6px}
+  .step b.t{font-size:16px}
+  .step p{margin:8px 0 0;font-size:13.5px;color:#33475b}
+  .btn{display:inline-block;padding:11px 18px;background:var(--ink);color:#fff;border-radius:8px;
+       text-decoration:none;font-weight:650;margin:12px 8px 0 0;font-size:14.5px;border:0;cursor:pointer}
+  .btn.alt{background:var(--accent)}
+  .btn:hover{filter:brightness(1.12)}
+  .note{font-size:12.5px;color:var(--mut);margin:8px 0 0}
   code{background:#eef2f7;padding:1px 5px;border-radius:4px;font-size:12.5px}
-  .done{display:none;background:#e8f6ec;border-color:#b6e0c2;color:#1c6b33}
+  svg{width:100%;height:auto;display:block;border-radius:10px}
+  .arrow{text-align:center;color:#b7c6d6;font-size:20px;line-height:1;margin:-4px 0 8px}
+  .done{display:none;border-color:#b6e0c2;background:#e8f6ec;color:#1c6b33}
+  @media(max-width:560px){.step{grid-template-columns:1fr}.step svg{max-width:280px;margin:6px auto 0}}
 </style>
 </head>
 <body>
-<h1>SIMO · Vencendo — Instalação</h1>
-<p class="sub">Painel de serviços vencendo/atrasados por regional no Geomapas.</p>
+<h1>SIMO · Vencendo</h1>
+<p class="sub">Instalação em 3 passos. Uma vez só.</p>
 
 <div class="step">
-  <b><span class="num">1</span>Instale o Tampermonkey</b><br>
-  <a class="btn" href="https://chromewebstore.google.com/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo" target="_blank">Chrome / Edge</a>
-  <a class="btn alt" href="https://addons.mozilla.org/firefox/addon/tampermonkey/" target="_blank">Firefox</a>
-  <p class="note">Na loja, clique em <b>Adicionar ao Chrome</b> e confirme em <b>Adicionar extensão</b>.
-  O navegador não permite instalar extensão sem esse clique.</p>
+  <div>
+    <b class="t"><span class="num">1</span>Instalar o Tampermonkey</b>
+    <p>É uma extensão do navegador. Na loja, clique no botão azul <b>Adicionar ao Chrome</b>
+      e confirme em <b>Adicionar extensão</b>.</p>
+    <a class="btn" href="https://chromewebstore.google.com/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo" target="_blank">Abrir loja (Chrome / Edge)</a>
+    <a class="btn alt" href="https://addons.mozilla.org/firefox/addon/tampermonkey/" target="_blank">Firefox</a>
+    <p class="note">O navegador não deixa instalar extensão sem esse clique.</p>
+  </div>
+  <svg viewBox="0 0 250 150" role="img" aria-label="Loja do Chrome com o botão Adicionar ao Chrome">
+    <rect width="250" height="150" fill="#eef3f8"/>
+    <rect x="10" y="12" width="230" height="126" rx="8" fill="#fff" stroke="#d7e1ec"/>
+    <rect x="10" y="12" width="230" height="16" rx="8" fill="#f1f5f9"/>
+    <circle cx="21" cy="20" r="3" fill="#f26d6d"/><circle cx="31" cy="20" r="3" fill="#f2c94c"/><circle cx="41" cy="20" r="3" fill="#6fcf97"/>
+    <rect x="24" y="42" width="34" height="34" rx="8" fill="#0B2E4F"/>
+    <text x="41" y="64" font-family="system-ui" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">TM</text>
+    <rect x="68" y="45" width="100" height="7" rx="3.5" fill="#c9d6e3"/>
+    <rect x="68" y="58" width="132" height="6" rx="3" fill="#e2eaf2"/>
+    <rect x="68" y="69" width="110" height="6" rx="3" fill="#e2eaf2"/>
+    <rect x="68" y="92" width="92" height="26" rx="6" fill="#1a73e8"/>
+    <text x="114" y="109" font-family="system-ui" font-size="9.5" font-weight="600" fill="#fff" text-anchor="middle">Adicionar ao Chrome</text>
+    <path d="M163 100 l4 12 3-5 5 3z" fill="#0B2E4F" stroke="#fff" stroke-width="1.2"/>
+    <rect x="24" y="88" width="34" height="6" rx="3" fill="#e2eaf2"/>
+    <rect x="24" y="100" width="26" height="6" rx="3" fill="#e2eaf2"/>
+    <rect x="24" y="112" width="30" height="6" rx="3" fill="#e2eaf2"/>
+  </svg>
 </div>
+<div class="arrow">↓</div>
 
 <div class="step">
-  <b><span class="num">2</span>Libere os scripts no Tampermonkey (só Chrome/Edge)</b><br>
-  Abra <code>chrome://extensions</code> → <b>Detalhes</b> do Tampermonkey → ligue <b>Permitir scripts do usuário</b>.<br>
-  <p class="note">Versões novas do Chrome exigem esse botão. No Edge: <code>edge://extensions</code>.</p>
+  <div>
+    <b class="t"><span class="num">2</span>Liberar os scripts</b>
+    <p>Sem isso o script instala mas <b>não roda</b>. Abra <code>chrome://extensions</code>
+      (Edge: <code>edge://extensions</code>), veja o Tampermonkey em <b>Detalhes</b> e ligue
+      <b>Permitir scripts do usuário</b>.</p>
+    <a class="btn" id="copy" href="javascript:void 0">Copiar chrome://extensions</a>
+    <p class="note">Cole na barra de endereços e dê Enter. A chave fica no fim da tela.</p>
+  </div>
+  <svg viewBox="0 0 250 150" role="img" aria-label="Tela de detalhes da extensão com a chave Permitir scripts do usuário ligada">
+    <rect width="250" height="150" fill="#eef3f8"/>
+    <rect x="10" y="12" width="230" height="126" rx="8" fill="#fff" stroke="#d7e1ec"/>
+    <rect x="10" y="12" width="230" height="16" rx="8" fill="#f1f5f9"/>
+    <rect x="22" y="18" width="120" height="5" rx="2.5" fill="#c9d6e3"/>
+    <rect x="24" y="40" width="30" height="30" rx="7" fill="#0B2E4F"/>
+    <text x="39" y="60" font-family="system-ui" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">TM</text>
+    <rect x="62" y="43" width="70" height="7" rx="3.5" fill="#b9c9d8"/>
+    <rect x="62" y="56" width="46" height="6" rx="3" fill="#e2eaf2"/>
+    <rect x="24" y="82" width="202" height="1" fill="#e6edf4"/>
+    <rect x="24" y="92" width="118" height="7" rx="3.5" fill="#8fa6b9"/>
+    <rect x="24" y="105" width="150" height="6" rx="3" fill="#e2eaf2"/>
+    <rect x="186" y="92" width="40" height="21" rx="10.5" fill="#1c8a4b"/>
+    <circle cx="216" cy="102.5" r="8" fill="#fff"/>
+    <rect x="24" y="120" width="98" height="6" rx="3" fill="#e2eaf2"/>
+    <path d="M150 116 l4 12 3-5 5 3z" fill="#0B2E4F" stroke="#fff" stroke-width="1.2"/>
+  </svg>
 </div>
+<div class="arrow">↓</div>
 
 <div class="step">
-  <b><span class="num">3</span>Instale o script</b><br>
-  <a class="btn" id="inst" href="simo-vencendo-teste.user.js">Instalar o script</a><br>
-  <p class="note">Se a tela do Tampermonkey não abrir: abra o <b>Tampermonkey</b> (ícone do navegador) →
-  <b>Painel</b> e <b>arraste</b> o arquivo <code>simo-vencendo-teste.user.js</code> para dentro da janela.
-  Confira se <b>Permitir acesso a URLs de arquivo</b> está ligado nos detalhes da extensão.</p>
-</div>
-
-<div class="step">
-  <b><span class="num">4</span>Abra o Geomapas</b><br>
-  <a class="btn" href="https://geomapas.celesc.com.br/simo" target="_blank">Abrir Geomapas</a>
-  <p class="note">Faça login normalmente. O painel <b>Vencendo · &lt;regional&gt;</b> aparece à direita.</p>
+  <div>
+    <b class="t"><span class="num">3</span>Instalar e abrir o Geomapas</b>
+    <p>Clique em <b>Instalar o script</b>. O Tampermonkey abre a tela de instalação:
+      confirme em <b>Instalar</b>. Depois abra o Geomapas e faça login.</p>
+    <a class="btn" id="inst" href="simo-vencendo-teste.user.js">Instalar o script</a>
+    <a class="btn alt" href="https://geomapas.celesc.com.br/simo" target="_blank">Abrir Geomapas</a>
+    <p class="note">Se nada abrir: ícone do Tampermonkey → <b>Painel</b> → abra o script
+      <code>simo-vencendo-teste</code> e salve com Ctrl+S.</p>
+  </div>
+  <svg viewBox="0 0 250 150" role="img" aria-label="Tela de instalação do Tampermonkey com o botão Instalar">
+    <rect width="250" height="150" fill="#eef3f8"/>
+    <rect x="10" y="12" width="230" height="126" rx="8" fill="#fff" stroke="#d7e1ec"/>
+    <rect x="10" y="12" width="230" height="20" rx="8" fill="#f1f5f9"/>
+    <text x="24" y="26" font-family="system-ui" font-size="10" font-weight="700" fill="#0B2E4F">Tampermonkey</text>
+    <rect x="24" y="44" width="64" height="8" rx="4" fill="#0B2E4F"/>
+    <rect x="24" y="58" width="150" height="6" rx="3" fill="#e2eaf2"/>
+    <rect x="24" y="69" width="128" height="6" rx="3" fill="#e2eaf2"/>
+    <rect x="24" y="80" width="140" height="6" rx="3" fill="#e2eaf2"/>
+    <rect x="24" y="100" width="86" height="26" rx="6" fill="#1c8a4b"/>
+    <text x="67" y="117" font-family="system-ui" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">Instalar</text>
+    <rect x="118" y="100" width="60" height="26" rx="6" fill="#fff" stroke="#cfdae6"/>
+    <text x="148" y="117" font-family="system-ui" font-size="10" fill="#5a6a7a" text-anchor="middle">Cancelar</text>
+    <path d="M140 96 l4 12 3-5 5 3z" fill="#0B2E4F" stroke="#fff" stroke-width="1.2"/>
+  </svg>
 </div>
 
 <div class="step done" id="ok">
-  <b>Instalação concluída.</b> Pode abrir o Geomapas e entrar.
+  <div><b class="t">Pronto.</b>
+  <p>Abra o Geomapas e entre. O painel <b>Vencendo · &lt;regional&gt;</b> aparece à direita.</p></div>
+  <div></div>
 </div>
 
 <script>
-  // Não dá pra detectar nem instalar extensão pelo navegador. O botão só
-  // dispara a instalação do .user.js e, depois, lembra de abrir o Geomapas.
+  // Navegador nao instala extensao sozinho; o maximo aqui e disparar o .user.js
+  // e avisar quando terminou.
   document.getElementById('inst').addEventListener('click', function () {
-    setTimeout(function () {
-      document.getElementById('ok').style.display = 'block';
-    }, 1200);
+    setTimeout(function () { document.getElementById('ok').style.display = 'grid'; }, 1200);
+  });
+  document.getElementById('copy').addEventListener('click', function () {
+    var t = 'chrome://extensions';
+    if (navigator.clipboard) navigator.clipboard.writeText(t);
+    this.textContent = 'Copiado: ' + t;
   });
 </script>
 </body>
