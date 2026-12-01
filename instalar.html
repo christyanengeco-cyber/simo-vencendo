@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>SIMO · Vencendo — Instalação</title>
+<style>
+  body{font-family:system-ui,sans-serif;max-width:660px;margin:32px auto;padding:0 20px;color:#0B2E4F;line-height:1.45}
+  h1{margin:0 0 4px;font-size:24px}
+  .sub{color:#5a6a7a;font-size:14px;margin:0 0 22px}
+  .step{border:1px solid #dde5ee;border-radius:10px;padding:14px 16px;margin:12px 0}
+  .step b{font-size:15px}
+  .num{display:inline-block;width:22px;height:22px;line-height:22px;text-align:center;border-radius:50%;
+        background:#0B2E4F;color:#fff;font-size:13px;margin-right:8px}
+  .btn{display:inline-block;padding:10px 18px;background:#0B2E4F;color:#fff;border-radius:7px;
+        text-decoration:none;font-weight:600;margin:10px 8px 2px 0;font-size:14px}
+  .btn.alt{background:#2b6ca3}
+  .btn:hover{filter:brightness(1.15)}
+  .note{font-size:12.5px;color:#5a6a7a;margin:8px 0 0}
+  code{background:#eef2f7;padding:1px 5px;border-radius:4px;font-size:12.5px}
+  .done{display:none;background:#e8f6ec;border-color:#b6e0c2;color:#1c6b33}
+</style>
+</head>
+<body>
+<h1>SIMO · Vencendo — Instalação</h1>
+<p class="sub">Painel de serviços vencendo/atrasados por regional no Geomapas.</p>
+
+<div class="step">
+  <b><span class="num">1</span>Instale o Tampermonkey</b><br>
+  <a class="btn" href="https://chromewebstore.google.com/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo" target="_blank">Chrome / Edge</a>
+  <a class="btn alt" href="https://addons.mozilla.org/firefox/addon/tampermonkey/" target="_blank">Firefox</a>
+  <p class="note">Na loja, clique em <b>Adicionar ao Chrome</b> e confirme em <b>Adicionar extensão</b>.
+  O navegador não permite instalar extensão sem esse clique.</p>
+</div>
+
+<div class="step">
+  <b><span class="num">2</span>Libere os scripts no Tampermonkey (só Chrome/Edge)</b><br>
+  Abra <code>chrome://extensions</code> → <b>Detalhes</b> do Tampermonkey → ligue <b>Permitir scripts do usuário</b>.<br>
+  <p class="note">Versões novas do Chrome exigem esse botão. No Edge: <code>edge://extensions</code>.</p>
+</div>
+
+<div class="step">
+  <b><span class="num">3</span>Instale o script</b><br>
+  <a class="btn" id="inst" href="simo-vencendo-teste.user.js">Instalar o script</a><br>
+  <p class="note">Se a tela do Tampermonkey não abrir: abra o <b>Tampermonkey</b> (ícone do navegador) →
+  <b>Painel</b> e <b>arraste</b> o arquivo <code>simo-vencendo-teste.user.js</code> para dentro da janela.
+  Confira se <b>Permitir acesso a URLs de arquivo</b> está ligado nos detalhes da extensão.</p>
+</div>
+
+<div class="step">
+  <b><span class="num">4</span>Abra o Geomapas</b><br>
+  <a class="btn" href="https://geomapas.celesc.com.br/simo" target="_blank">Abrir Geomapas</a>
+  <p class="note">Faça login normalmente. O painel <b>Vencendo · &lt;regional&gt;</b> aparece à direita.</p>
+</div>
+
+<div class="step done" id="ok">
+  <b>Instalação concluída.</b> Pode abrir o Geomapas e entrar.
+</div>
+
+<script>
+  // Não dá pra detectar nem instalar extensão pelo navegador. O botão só
+  // dispara a instalação do .user.js e, depois, lembra de abrir o Geomapas.
+  document.getElementById('inst').addEventListener('click', function () {
+    setTimeout(function () {
+      document.getElementById('ok').style.display = 'block';
+    }, 1200);
+  });
+</script>
+</body>
+</html>

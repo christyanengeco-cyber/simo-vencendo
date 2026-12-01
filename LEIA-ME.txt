@@ -1,0 +1,22 @@
+SIMO · Vencendo — pacote de instalação
+=====================================
+
+Arquivos:
+- simo-vencendo-teste.user.js  -> o script
+- instalar.html                -> guia com os botões na ordem
+
+Passos (para quem NUNCA usou extensão):
+1. Abra instalar.html e clique em "Chrome / Edge" (ou "Firefox") e depois em
+   "Adicionar ao Chrome". O navegador NÃO instala extensão sem esse clique.
+2. Só no Chrome/Edge: chrome://extensions -> Detalhes do Tampermonkey ->
+   ligar "Permitir scripts do usuário".
+3. Volte no instalar.html e clique em "Instalar o script". Se não abrir a tela
+   do Tampermonkey: abra o painel do Tampermonkey e arraste o arquivo
+   simo-vencendo-teste.user.js para dentro da janela.
+4. Abra https://geomapas.celesc.com.br/simo e faça login. O painel
+   "Vencendo · <regional>" aparece à direita.
+
+Por que não é 100% automático: nenhum navegador permite instalar extensão
+sozinho, e o Tampermonkey não instala script a partir de arquivo local sem
+interação. Se o arquivo .user.js estiver num endereço http(s) (Gist, intranet,
+servidor interno), o passo 3 vira um clique único e direto no "Instalar".
