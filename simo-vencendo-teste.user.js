@@ -2,6 +2,8 @@
 // @name         SIMO · Vencendo (teste multi-região)
 // @namespace    celesc.simo.vencendo.teste
 // @version      2.21.1-teste
+// @updateURL    https://christyanengeco-cyber.github.io/simo-vencendo/simo-vencendo-teste.user.js
+// @downloadURL  https://christyanengeco-cyber.github.io/simo-vencendo/simo-vencendo-teste.user.js
 // @description  Painel operacional dos serviços vencendo/atrasados por regional no Geomapas: regional automática, filtro de cidades, equipe responsável, corte "até a data", notificações, lotes por equipe, divisão geográfica e ordenação pela rota real das equipes. Versão de teste multi-região.
 // @match        https://geomapas.celesc.com.br/*
 // @run-at       document-start
