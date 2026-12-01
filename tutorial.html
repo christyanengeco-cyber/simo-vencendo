@@ -35,6 +35,10 @@
        font-size:13.5px;color:#2c455c;margin:14px 0 0}
   .warn{border-left:3px solid #d69e2e;background:#fffaf0;padding:10px 14px;border-radius:0 8px 8px 0;
        font-size:13.5px;color:#6b4d10;margin:14px 0 0}
+  .shot{margin:16px 0 0}
+  .shot img{width:100%;max-width:480px;height:auto;display:block;border:1px solid var(--line);
+       border-radius:10px;box-shadow:0 2px 8px rgba(11,46,79,.13)}
+  .shot figcaption{font-size:12.5px;color:var(--mut);margin-top:6px;max-width:480px}
   table{border-collapse:collapse;width:100%;font-size:13.8px;margin:10px 0 0}
   th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
   th{font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:var(--mut);font-weight:650}
@@ -45,7 +49,7 @@
 </head>
 <body>
 <h1>SIMO · Vencendo — como usar</h1>
-<p class="sub">Guia rápido do painel que aparece no Geomapas.</p>
+<p class="sub">Guia rápido do painel que aparece no Geomapas. As imagens usam dados de exemplo.</p>
 <a class="back" href="instalar.html">← voltar para a instalação</a>
 
 <nav>
@@ -93,6 +97,11 @@
     <tr><td>Aba <b>Arquivados</b></td><td>O que você tirou da lista. Dá para restaurar.</td></tr>
   </table>
   <div class="tip">Clicar de novo num filtro ligado desliga ele. Se a lista esvaziar, é sinal de que algum filtro está ativo.</div>
+  <figure class="shot">
+    <img src="img/painel-equipes.png" alt="Painel do SIMO Vencendo na aba Equipes, com os totais do topo e a lista de equipes">
+    <figcaption>Painel aberto na aba <b>Equipes</b>: regional no topo, os três números do dia,
+      os filtros e as equipes com a contagem de serviços.</figcaption>
+  </figure>
 </section>
 
 <section id="filtros">
@@ -135,6 +144,11 @@
       <dd>Ao abrir a equipe, a rota dela é ligada no mapa. Fechar a equipe desliga.</dd>
     </dl>
   </div>
+  <figure class="shot">
+    <img src="img/painel-equipe.png" alt="Equipe aberta mostrando endereço, vencimento e o número de cada serviço na rota">
+    <figcaption>Equipe aberta: cada serviço com o número da posição na rota, endereço, UC e
+      vencimento. Na linha do tempo, vermelho é atrasado.</figcaption>
+  </figure>
 </section>
 
 <section id="lotes">
@@ -186,6 +200,11 @@
       <dd>A lixeira tira o serviço da lista. Ele vai para <b>Arquivados</b> e pode voltar quando o Geomapas concluir.</dd>
     </dl>
   </div>
+  <figure class="shot">
+    <img src="img/painel-servicos.png" alt="Aba Serviços com a lista corrida de serviços e os filtros de tipo">
+    <figcaption>Aba <b>Serviços</b>: lista corrida, sem separar por equipe, com os filtros de
+      equipe e de tipo de serviço acima.</figcaption>
+  </figure>
 </section>
 
 <section id="avisos">
