@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         SIMO · Vencendo
 // @namespace    celesc.simo.vencendo
-// @version      2.23.9
+// @version      2.23.10
 // @updateURL    https://christyanengeco-cyber.github.io/simo-vencendo/simo-vencendo.user.js
 // @downloadURL  https://christyanengeco-cyber.github.io/simo-vencendo/simo-vencendo.user.js
 // @description  Painel operacional dos serviços vencendo/atrasados por regional no Geomapas: regional automática, filtro de cidades, equipe responsável, corte "até a data", notificações, lotes por equipe, divisão geográfica e ordenação pela rota real das equipes.
@@ -5065,13 +5065,7 @@
     const r = btn.getBoundingClientRect();
     const w = pop.offsetWidth || larguraPadrao;
     const h = pop.offsetHeight || 0;
-    // Se o popup cabe no painel, fica preso dentro dele (nunca sobre o mapa).
-    // Os largos (Serviços) não cabem e caem no limite da janela.
-    const pr = state.ui && state.ui.panel ? state.ui.panel.getBoundingClientRect() : null;
-    const dentro = !!(pr && pr.width && w + 16 <= pr.width);
-    const minL = dentro ? pr.left + 8 : 8;
-    const maxL = dentro ? pr.right - w - 8 : window.innerWidth - w - 8;
-    const left = Math.max(minL, Math.min(r.right - w, maxL));
+    const left = Math.max(8, Math.min(r.right - w, window.innerWidth - w - 8));
     let top = r.bottom + 4;
     if (h && top + h > window.innerHeight - 8) top = Math.max(8, r.top - h - 4);
     pop.style.left = left + 'px';
