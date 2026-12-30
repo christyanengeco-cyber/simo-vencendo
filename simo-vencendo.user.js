@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         SIMO · Vencendo
 // @namespace    celesc.simo.vencendo
-// @version      2.23.8
+// @version      2.23.9
 // @updateURL    https://christyanengeco-cyber.github.io/simo-vencendo/simo-vencendo.user.js
 // @downloadURL  https://christyanengeco-cyber.github.io/simo-vencendo/simo-vencendo.user.js
 // @description  Painel operacional dos serviços vencendo/atrasados por regional no Geomapas: regional automática, filtro de cidades, equipe responsável, corte "até a data", notificações, lotes por equipe, divisão geográfica e ordenação pela rota real das equipes.
@@ -2287,7 +2287,7 @@
     '.sv-panel::-webkit-scrollbar{width:9px}' +
     '.sv-panel::-webkit-scrollbar-thumb{background:#C7D2DC;border-radius:6px;border:2px solid var(--bg)}' +
     '.sv-resize{position:fixed;left:auto;right:415px;top:0;bottom:0;width:10px;cursor:col-resize;' +
-    'z-index:2147483010;background:transparent;pointer-events:auto;touch-action:none}' +
+    'z-index:50;background:transparent;pointer-events:auto;touch-action:none}' +
     '.sv-resize::after{content:"";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);' +
     'width:3px;height:52px;border-radius:3px;background:rgba(11,46,79,.35);opacity:0;transition:opacity .15s ease}' +
     '.sv-resize:hover::after,.sv-resize:active::after{opacity:1}' +
